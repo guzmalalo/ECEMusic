@@ -47,6 +47,16 @@ public class PlayList {
     }
 
 
+    public Set<String> artistes(){
+        Set<String> mesArtistes = new TreeSet<>();
+
+        for (Chanson c : chansons){
+            mesArtistes.add(c.getArtiste());
+        }
+
+        return  mesArtistes;
+    }
+
     @Override
     public String toString() {
         int i = 1;
